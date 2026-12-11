@@ -1,0 +1,2011 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\TEST8\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "D:\\TEST8\\playwright.config.ts",
+    "rootDir": "D:/TEST8/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/TEST8/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "setup",
+        "name": "setup",
+        "testDir": "D:/TEST8/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/auth\\.setup\\.ts/"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/TEST8/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/TEST8/tests",
+        "testIgnore": [
+          "/auth\\.setup\\.ts/",
+          "/internet\\//"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/TEST8/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "internet",
+        "name": "internet",
+        "testDir": "D:/TEST8/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/internet\\/.*\\.spec\\.ts/"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\TEST8\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "setup",
+        "testDir": "D:\\TEST8\\tests",
+        "snapshotDir": "D:\\TEST8\\tests",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://www.saucedemo.com",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "setup"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\TEST8\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "chromium",
+        "testDir": "D:\\TEST8\\tests",
+        "snapshotDir": "D:\\TEST8\\tests",
+        "testIgnore": [
+          {},
+          {}
+        ],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://www.saucedemo.com",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "storageState": ".auth/standard.json"
+        },
+        "dependencies": [
+          "setup"
+        ],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\TEST8\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "internet",
+        "testDir": "D:\\TEST8\\tests",
+        "snapshotDir": "D:\\TEST8\\tests",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://the-internet.herokuapp.com",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "storageState": {
+            "cookies": [],
+            "origins": []
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "internet"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "artifacts/single-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "auth.setup.ts",
+      "file": "auth.setup.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "підготовка входу standard_user",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "4024010295"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "setup",
+              "projectName": "setup",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1070,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:24:54.699Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "4024010295"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "17e3fe6f4d9d8bd79c6b-f4d29c64f8f1fabfa15e",
+          "file": "auth.setup.ts",
+          "line": 2,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "checkout.spec.ts",
+      "file": "checkout.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "оформлення замовлення завершується подякою",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "4099960824"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2328,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:14.908Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "4099960824"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "customer",
+                      "contentType": "application/json",
+                      "body": "eyJmaXJzdE5hbWUiOiJFZGEiLCJsYXN0TmFtZSI6Ik1hY0d5dmVyIiwicG9zdGFsQ29kZSI6IjI2MDY5In0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "25ab1bfc84c57e3e3a45-f32a61d9ac73b05cac2a",
+          "file": "checkout.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "порожнє прізвище блокує оформлення",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "1409846598"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1748,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:15.016Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "1409846598"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "25ab1bfc84c57e3e3a45-2c7771d9f449fc4bd1b6",
+          "file": "checkout.spec.ts",
+          "line": 14,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "inventory.spec.ts",
+      "file": "inventory.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "каталог містить шість товарів",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "3647276464"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1824,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:14.993Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "3647276464"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "491382254a121adeeb47-fa18ad5964225fb6b40e",
+          "file": "inventory.spec.ts",
+          "line": 2,
+          "column": 1
+        },
+        {
+          "title": "сортування цін lohi",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "853491304"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 1706,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:14.958Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "853491304"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "491382254a121adeeb47-393538ecceeaa803ebf2",
+          "file": "inventory.spec.ts",
+          "line": 6,
+          "column": 3
+        },
+        {
+          "title": "сортування цін hilo",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "853366504"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 1249,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:17.160Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "853366504"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "491382254a121adeeb47-e4aed5f6b869615a1a21",
+          "file": "inventory.spec.ts",
+          "line": 6,
+          "column": 3
+        },
+        {
+          "title": "сортування назв Z до A",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "146774898"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1299,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:17.177Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "146774898"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "491382254a121adeeb47-d0e09eca4bfc1ad482c2",
+          "file": "inventory.spec.ts",
+          "line": 15,
+          "column": 1
+        },
+        {
+          "title": "додавання товару оновлює лічильник",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "559542628"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1216,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:17.247Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "559542628"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "491382254a121adeeb47-8ee6e40c25fa76caeb37",
+          "file": "inventory.spec.ts",
+          "line": 23,
+          "column": 1
+        },
+        {
+          "title": "видалення товару очищає кошик",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "3681887064"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1767,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:17.577Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "3681887064"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "491382254a121adeeb47-35dca7c7105880d79d44",
+          "file": "inventory.spec.ts",
+          "line": 27,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "login.spec.ts",
+      "file": "login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "коректні дані відкривають каталог",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "3625610730"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 1437,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:18.419Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "3625610730"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "41d3fd2474a19feb00a1-ac81dfdc39c7fb90a20c",
+          "file": "login.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "заблокований користувач бачить помилку",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "1592860246"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1419,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:18.472Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "1592860246"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "41d3fd2474a19feb00a1-7b87d169feae9f4379bb",
+          "file": "login.spec.ts",
+          "line": 9,
+          "column": 1
+        },
+        {
+          "title": "порожня форма не пропускає до каталогу",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "828041619"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1085,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:18.485Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "828041619"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "41d3fd2474a19feb00a1-1b626f829f8447cb4117",
+          "file": "login.spec.ts",
+          "line": 16,
+          "column": 1
+        },
+        {
+          "title": "гість не має доступу до каталогу",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "4169755278"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1038,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:19.356Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "4169755278"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "41d3fd2474a19feb00a1-6d4bb30cbd6b83ab5833",
+          "file": "login.spec.ts",
+          "line": 22,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "product-details.spec.ts",
+      "file": "product-details.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "деталі відповідають картці: Sauce Labs Backpack",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "2291786938"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1562,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:19.581Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "2291786938"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "225a4f3b51d281b6be60-e1850f13cbb264f34255",
+          "file": "product-details.spec.ts",
+          "line": 4,
+          "column": 3
+        },
+        {
+          "title": "деталі відповідають картці: Sauce Labs Bike Light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "3822203569"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 1300,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:19.869Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "3822203569"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "225a4f3b51d281b6be60-4a0eb55df47c7f1bcdfd",
+          "file": "product-details.spec.ts",
+          "line": 4,
+          "column": 3
+        },
+        {
+          "title": "деталі відповідають картці: Sauce Labs Bolt T-Shirt",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "2574094540"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1319,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:19.907Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "2574094540"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "225a4f3b51d281b6be60-9f4023fa66ef28d27ba6",
+          "file": "product-details.spec.ts",
+          "line": 4,
+          "column": 3
+        },
+        {
+          "title": "деталі відповідають картці: Sauce Labs Fleece Jacket",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "3373800524"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2003,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:20.407Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "3373800524"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "225a4f3b51d281b6be60-1ac92c959fe2cf0bc721",
+          "file": "product-details.spec.ts",
+          "line": 4,
+          "column": 3
+        },
+        {
+          "title": "деталі відповідають картці: Sauce Labs Onesie",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "2657025123"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1267,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:21.150Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "2657025123"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "225a4f3b51d281b6be60-d5470a42b70b5b9e7bae",
+          "file": "product-details.spec.ts",
+          "line": 4,
+          "column": 3
+        },
+        {
+          "title": "деталі відповідають картці: Test.allTheThings() T-Shirt (Red)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "2445110438"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 1368,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:21.176Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "2445110438"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "225a4f3b51d281b6be60-f53b9fae18470df2315b",
+          "file": "product-details.spec.ts",
+          "line": 4,
+          "column": 3
+        },
+        {
+          "title": "додавання з деталей оновлює каталог",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "2732292786"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1505,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:21.232Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "2732292786"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "225a4f3b51d281b6be60-0e026f8eb03cf064d484",
+          "file": "product-details.spec.ts",
+          "line": 17,
+          "column": 1
+        },
+        {
+          "title": "видалення з деталей очищає кошик",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "2011065252"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1095,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:22.416Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "2011065252"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "225a4f3b51d281b6be60-5f2898ed375d8ea601ef",
+          "file": "product-details.spec.ts",
+          "line": 27,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "internet\\dialogs.spec.ts",
+      "file": "internet/dialogs.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "D1: прийняття alert",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "4286450742"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3422,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:24:54.675Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "4286450742"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e4bed1bfb5e090e8ec71-15594e96d7f3d85c9eb9",
+          "file": "internet/dialogs.spec.ts",
+          "line": 2,
+          "column": 1
+        },
+        {
+          "title": "D2: скасування confirm",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "645140986"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3623,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:24:54.721Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "645140986"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e4bed1bfb5e090e8ec71-cc88ba2b312d3d67d970",
+          "file": "internet/dialogs.spec.ts",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "D3: український текст у prompt",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "3475585753"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 3835,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:24:54.751Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "3475585753"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e4bed1bfb5e090e8ec71-c8edbf5e01f016ba6580",
+          "file": "internet/dialogs.spec.ts",
+          "line": 11,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "internet\\dynamic.spec.ts",
+      "file": "internet/dynamic.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "L1: динамічна поява Hello World!",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "944406955"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8810,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:24:57.187Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "944406955"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c1b7844d44a9147d1e0f-8fccdd17d8efdfa12eff",
+          "file": "internet/dynamic.spec.ts",
+          "line": 2,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "internet\\files.spec.ts",
+      "file": "internet/files.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "U1: вивантаження текстового файлу",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "3782980757"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3485,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:24:58.615Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "3782980757"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39173ce88a88ffc7f5a1-5c9fbe23b061a3d04d4b",
+          "file": "internet/files.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "U2: збереження непорожнього файлу",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "2826528841"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3592,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:24:58.624Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "2826528841"
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "download",
+                      "contentType": "text/plain",
+                      "path": "D:\\TEST8\\test-results\\internet-files-U2-збереження-непорожнього-файлу-internet\\attachments\\download-928ea22c30699797672c7599970657515983e89e.txt"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "39173ce88a88ffc7f5a1-10b7ae1e4950a32a8cf6",
+          "file": "internet/files.spec.ts",
+          "line": 9,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "internet\\forms.spec.ts",
+      "file": "internet/forms.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "F1: вибір Option 2",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "4068229293"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 3043,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:24:58.785Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "4068229293"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "17ce778a7946e0a02114-5e5a49c740dd51f564d2",
+          "file": "internet/forms.spec.ts",
+          "line": 2,
+          "column": 1
+        },
+        {
+          "title": "F2: встановлення стану прапорців",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "3183695394"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 3162,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:01.834Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "3183695394"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "17ce778a7946e0a02114-6049296673562e94f846",
+          "file": "internet/forms.spec.ts",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "F3: повзунок 0 до 1.5",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "3382485819"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3097,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:02.110Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "3382485819"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "17ce778a7946e0a02114-caa666bfa6c2ca33cacc",
+          "file": "internet/forms.spec.ts",
+          "line": 13,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "internet\\tables.spec.ts",
+      "file": "internet/tables.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "T1: чотири рядки таблиці",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "1217996345"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3089,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:02.228Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "1217996345"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "72090fa3b2c8483f225a-ecd75690615d393bc3ce",
+          "file": "internet/tables.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "T2: дані Conway",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "1311304982"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 3086,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:05.005Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "1311304982"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "72090fa3b2c8483f225a-2ad8b236e03ebea95192",
+          "file": "internet/tables.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "T3: сортування прізвищ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "1583532369"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3410,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:05.216Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "1583532369"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "72090fa3b2c8483f225a-0f1eab02953026125740",
+          "file": "internet/tables.spec.ts",
+          "line": 9,
+          "column": 1
+        },
+        {
+          "title": "T4: загальна сума 251 долар",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "1284909767"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3070,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:05.323Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "1284909767"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "72090fa3b2c8483f225a-1f34ea2723d29471964f",
+          "file": "internet/tables.spec.ts",
+          "line": 16,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "internet\\variant1.spec.ts",
+      "file": "internet/variant1.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "V1: додавання п’яти елементів",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "1937023367"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3404,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:06.126Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "1937023367"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "17383bac64aa6bf1749c-4edd855c22cd7ccaae3f",
+          "file": "internet/variant1.spec.ts",
+          "line": 2,
+          "column": 1
+        },
+        {
+          "title": "V2: видалення двох із п’яти елементів",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "4079073994"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 3375,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:08.100Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "4079073994"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "17383bac64aa6bf1749c-960b29bb21d684ed0973",
+          "file": "internet/variant1.spec.ts",
+          "line": 8,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "internet\\windows-frames.spec.ts",
+      "file": "internet/windows-frames.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "W1: нова та вихідна вкладки",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "1813189345"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3295,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:08.401Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "1813189345"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8e5428894538303aa8a1-1b7c1608b9ef5c630a83",
+          "file": "internet/windows-frames.spec.ts",
+          "line": 2,
+          "column": 1
+        },
+        {
+          "title": "W2: введення тексту у фреймі",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "faker-seed",
+                  "description": "1393032969"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "internet",
+              "projectName": "internet",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5164,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:08.635Z",
+                  "annotations": [
+                    {
+                      "type": "faker-seed",
+                      "description": "1393032969"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8e5428894538303aa8a1-ea77a5690d612aa89f2d",
+          "file": "internet/windows-frames.spec.ts",
+          "line": 9,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-11T12:24:53.074Z",
+    "duration": 30527.081,
+    "expected": 38,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,24 @@
+const {chromium}=require('@playwright/test');
+const fs=require('node:fs');
+const path=require('node:path');
+(async()=>{
+  const browser=await chromium.launch();
+  const page=await browser.newPage({viewport:{width:1280,height:850},storageState:'.auth/standard.json'});
+  fs.mkdirSync('artifacts/screenshots',{recursive:true});
+  await page.goto('https://www.saucedemo.com/inventory.html');
+  await page.locator('.inventory_item').first().waitFor();
+  await page.screenshot({path:'artifacts/screenshots/inventory.png'});
+  await page.getByText('Sauce Labs Backpack',{exact:true}).click();
+  await page.locator('.inventory_details_name').waitFor();
+  await page.screenshot({path:'artifacts/screenshots/details.png'});
+  const version=browser.version();
+  fs.writeFileSync('artifacts/browser.json',JSON.stringify({version}));
+  const raw=fs.readFileSync('artifacts/stress-run.txt','utf8');
+  const tail=raw.split(/\r?\n/).filter(x=>x.trim()).slice(-7).join('\n');
+  await page.setViewportSize({width:1280,height:460});
+  await page.setContent('<html lang="uk"><meta charset="utf-8"><style>body{background:#111827;color:#eee;font:20px Consolas;padding:32px}h1{font:24px Arial}pre{white-space:pre-wrap}</style><h1>Збережений вивід CLI (artifacts/stress-run.txt)</h1><pre></pre></html>');
+  await page.locator('pre').textContent();
+  await page.locator('pre').evaluate((el,text)=>el.textContent=text,'> npx playwright test --workers=4 --repeat-each=5\n\n'+tail);
+  await page.screenshot({path:'artifacts/screenshots/cli-log.png'});
+  await browser.close();
+})().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,19 @@
+{
+  "seed": 1449524349,
+  "first": {
+    "firstName": "Eugenia",
+    "lastName": "Koelpin",
+    "postalCode": "10468"
+  },
+  "repeated": {
+    "firstName": "Eugenia",
+    "lastName": "Koelpin",
+    "postalCode": "10468"
+  },
+  "negative": {
+    "firstName": "Eugenia",
+    "lastName": "",
+    "postalCode": "10468"
+  },
+  "reproducible": true
+}

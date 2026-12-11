@@ -1,0 +1,4 @@
+
+> lab8-zhukov-variant1@1.0.0 typecheck
+> tsc --noEmit
+

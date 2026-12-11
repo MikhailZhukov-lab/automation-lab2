@@ -1,0 +1,15 @@
+const { spawnSync } = require('node:child_process');
+const fs = require('node:fs');
+const mode=process.argv[2] || 'single';
+fs.mkdirSync('artifacts',{recursive:true});
+const args=['node_modules/@playwright/test/cli.js','test'];
+if(mode==='stress') args.push('--workers=4','--repeat-each=5');
+if(mode==='baseline') args.push('--config=baseline.config.ts');
+const env={...process.env,RESULT_JSON:`artifacts/${mode}-results.json`};
+delete env.NO_COLOR;
+delete env.FORCE_COLOR;
+const result=spawnSync(process.execPath,args,{encoding:'utf8',env,maxBuffer:20*1024*1024});
+const output=(result.stdout||'')+(result.stderr||'');
+fs.writeFileSync(`artifacts/${mode}-run.txt`,output);
+console.log(output);
+process.exitCode=result.status || 0;

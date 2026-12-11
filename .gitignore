@@ -1,5 +1,12 @@
 node_modules/
+.auth/
+test-results/
+playwright-report/
+__pycache__/
 coverage/
 *.log
 .DS_Store
 .vitest/
+artifacts/layout/
+artifacts/development-first-*
+artifacts/results.json

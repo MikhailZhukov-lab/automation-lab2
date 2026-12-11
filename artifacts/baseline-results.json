@@ -1,0 +1,1242 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\TEST8\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config=baseline.config.ts"
+    ],
+    "configFile": "D:\\TEST8\\baseline.config.ts",
+    "rootDir": "D:/TEST8/baseline",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/TEST8/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "lab6",
+        "name": "lab6",
+        "testDir": "D:/TEST8/baseline/lab6",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/TEST8/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "lab7",
+        "name": "lab7",
+        "testDir": "D:/TEST8/baseline/lab7",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\TEST8\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "lab6",
+        "testDir": "D:\\TEST8\\baseline\\lab6",
+        "snapshotDir": "D:\\TEST8\\baseline\\lab6",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://www.saucedemo.com"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "lab6"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\TEST8\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "lab7",
+        "testDir": "D:\\TEST8\\baseline\\lab7",
+        "snapshotDir": "D:\\TEST8\\baseline\\lab7",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://the-internet.herokuapp.com"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "lab7"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "artifacts/baseline-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "lab6\\inventory.spec.js",
+      "file": "lab6/inventory.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Каталог і кошик",
+          "file": "lab6/inventory.spec.js",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "каталог містить шість товарів",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "lab6",
+                  "projectName": "lab6",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1116,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Перевіряю кількість товарних карток",
+                          "duration": 44
+                        }
+                      ],
+                      "startTime": "2026-12-11T12:25:36.395Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37e96d6df1999c5cdad2-d7f841c5cb661e59326e",
+              "file": "lab6/inventory.spec.js",
+              "line": 11,
+              "column": 3
+            },
+            {
+              "title": "сортування цін за зростанням працює",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "lab6",
+                  "projectName": "lab6",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 1287,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Вибираю сортування цін від меншої до більшої",
+                          "duration": 53
+                        },
+                        {
+                          "title": "Перевіряю порядок усіх цін у списку",
+                          "duration": 46
+                        }
+                      ],
+                      "startTime": "2026-12-11T12:25:36.267Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37e96d6df1999c5cdad2-d28f187f02ccd20a8782",
+              "file": "lab6/inventory.spec.js",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "додавання товару оновлює лічильник кошика",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "lab6",
+                  "projectName": "lab6",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 1244,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Додаю рюкзак Sauce Labs до кошика",
+                          "duration": 42
+                        },
+                        {
+                          "title": "Перевіряю, що лічильник кошика дорівнює одному",
+                          "duration": 37
+                        }
+                      ],
+                      "startTime": "2026-12-11T12:25:36.301Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37e96d6df1999c5cdad2-5076d4a6950ea83baafb",
+              "file": "lab6/inventory.spec.js",
+              "line": 28,
+              "column": 3
+            },
+            {
+              "title": "видалення товару очищає кошик",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "lab6",
+                  "projectName": "lab6",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 1618,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Додаю велосипедний ліхтар до кошика",
+                          "duration": 135
+                        },
+                        {
+                          "title": "Видаляю ліхтар і перевіряю, що лічильник зник",
+                          "duration": 39
+                        }
+                      ],
+                      "startTime": "2026-12-11T12:25:36.255Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37e96d6df1999c5cdad2-1ab8a657e32e2d4a37bd",
+              "file": "lab6/inventory.spec.js",
+              "line": 39,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "Індивідуальний варіант 1",
+          "file": "lab6/inventory.spec.js",
+          "line": 53,
+          "column": 6,
+          "specs": [
+            {
+              "title": "сортує ціни за спаданням (hilo)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "lab6",
+                  "projectName": "lab6",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 1261,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Вибираю сортування цін від більшої до меншої",
+                          "duration": 38
+                        },
+                        {
+                          "title": "Перевіряю спадний порядок цін",
+                          "duration": 60
+                        },
+                        {
+                          "title": "Зберігаю скриншот відсортованого каталогу",
+                          "duration": 223
+                        }
+                      ],
+                      "startTime": "2026-12-11T12:25:37.886Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "Каталог після сортування за спаданням",
+                          "contentType": "image/png",
+                          "path": "D:\\TEST8\\test-results\\inventory-Індивідуальний-в-44216-тує-ціни-за-спаданням-hilo--lab6\\attachments\\Каталог-після-сортування-за-спаданням-132d097ca982833517293dd02ac3e0ce758bfa2e.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37e96d6df1999c5cdad2-52f6ba60e7d39ef20b25",
+              "file": "lab6/inventory.spec.js",
+              "line": 60,
+              "column": 3
+            },
+            {
+              "title": "сортує назви від Z до A (za)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "lab6",
+                  "projectName": "lab6",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 1084,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Вибираю сортування назв від Z до A",
+                          "duration": 22
+                        },
+                        {
+                          "title": "Перевіряю першу й останню назви у списку",
+                          "duration": 59
+                        }
+                      ],
+                      "startTime": "2026-12-11T12:25:37.927Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "37e96d6df1999c5cdad2-397a654d390e6b96744f",
+              "file": "lab6/inventory.spec.js",
+              "line": 79,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "lab6\\login.spec.js",
+      "file": "lab6/login.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Вхід до системи",
+          "file": "lab6/login.spec.js",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "коректні дані відкривають каталог",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "lab6",
+                  "projectName": "lab6",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 887,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Відкриваю сторінку входу Swag Labs",
+                          "duration": 350
+                        },
+                        {
+                          "title": "Вводжу ім’я користувача й пароль",
+                          "duration": 98
+                        },
+                        {
+                          "title": "Натискаю кнопку входу",
+                          "duration": 225
+                        },
+                        {
+                          "title": "Перевіряю адресу й заголовок каталогу",
+                          "duration": 29
+                        }
+                      ],
+                      "startTime": "2026-12-11T12:25:37.986Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "badc1754af1944f68b2b-163418526bbbbab96a6d",
+              "file": "lab6/login.spec.js",
+              "line": 6,
+              "column": 3
+            },
+            {
+              "title": "заблокований користувач бачить повідомлення про помилку",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "lab6",
+                  "projectName": "lab6",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 879,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Відкриваю сторінку входу Swag Labs",
+                          "duration": 357
+                        },
+                        {
+                          "title": "Вводжу ім’я користувача й пароль",
+                          "duration": 252
+                        },
+                        {
+                          "title": "Натискаю кнопку входу",
+                          "duration": 95
+                        },
+                        {
+                          "title": "Перевіряю повідомлення про блокування та відсутність входу",
+                          "duration": 15
+                        }
+                      ],
+                      "startTime": "2026-12-11T12:25:38.207Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "badc1754af1944f68b2b-2d716075302c08ae93fc",
+              "file": "lab6/login.spec.js",
+              "line": 14,
+              "column": 3
+            },
+            {
+              "title": "порожня форма не пропускає до каталогу",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "lab6",
+                  "projectName": "lab6",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 534,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Відкриваю форму й надсилаю її порожньою",
+                          "duration": 376
+                        },
+                        {
+                          "title": "Перевіряю повідомлення про обов’язкове ім’я користувача",
+                          "duration": 10
+                        }
+                      ],
+                      "startTime": "2026-12-11T12:25:38.879Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "badc1754af1944f68b2b-080fd16c1d64baf2b8d1",
+              "file": "lab6/login.spec.js",
+              "line": 24,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "lab7\\dialogs.spec.ts",
+      "file": "lab7/dialogs.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "D1: прийняття alert",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3186,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:40.200Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c8c8ce29fa4987e6487c-16111cae6d66cf7bf693",
+          "file": "lab7/dialogs.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "D2: скасування confirm",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 3304,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:40.326Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c8c8ce29fa4987e6487c-a582a9c5acb23c0e261c",
+          "file": "lab7/dialogs.spec.ts",
+          "line": 13,
+          "column": 1
+        },
+        {
+          "title": "D3: український текст у prompt",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3181,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:40.127Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c8c8ce29fa4987e6487c-ea91522071b3bbf5d2d8",
+          "file": "lab7/dialogs.spec.ts",
+          "line": 18,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "lab7\\dynamic.spec.ts",
+      "file": "lab7/dynamic.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "L1: динамічна поява Hello World!",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7119,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:40.897Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91393c7c0ef4e18ee99e-397818f8aa73446d974c",
+          "file": "lab7/dynamic.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "lab7\\files.spec.ts",
+      "file": "lab7/files.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "U1: вивантаження текстового файлу",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3328,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:43.562Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1de639fdc719e2321283-f098e6f21538eb038fd4",
+          "file": "lab7/files.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "U2: збереження непорожнього файлу",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1650,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:43.744Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "download",
+                      "contentType": "text/plain",
+                      "path": "D:\\TEST8\\test-results\\files-U2-збереження-непорожнього-файлу-lab7\\attachments\\download-0adb5384066a7eae7180a20f3885b243875352de.txt"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1de639fdc719e2321283-48428df096b30f567b34",
+          "file": "lab7/files.spec.ts",
+          "line": 12,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "lab7\\forms.spec.ts",
+      "file": "lab7/forms.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "F1: вибір Option 2",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 2931,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:44.028Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3d495e9d89fc3701f213-27d712e71b2918b8bc39",
+          "file": "lab7/forms.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "F2: встановлення стану прапорців",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3026,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:45.402Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3d495e9d89fc3701f213-dbb5b997e70c085d23a1",
+          "file": "lab7/forms.spec.ts",
+          "line": 11,
+          "column": 1
+        },
+        {
+          "title": "F3: повзунок 0 → 1.5",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1573,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:46.898Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3d495e9d89fc3701f213-6abcacd30bafe4156480",
+          "file": "lab7/forms.spec.ts",
+          "line": 21,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "lab7\\tables.spec.ts",
+      "file": "lab7/tables.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "T1: чотири рядки таблиці",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 2867,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:46.971Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a07838ef6032188d560c-5d01c134733a493d2810",
+          "file": "lab7/tables.spec.ts",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "T2: дані Conway",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1506,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:48.195Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a07838ef6032188d560c-3fa44258ef462495dfa4",
+          "file": "lab7/tables.spec.ts",
+          "line": 10,
+          "column": 1
+        },
+        {
+          "title": "T3: сортування прізвищ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2939,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:48.439Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a07838ef6032188d560c-78471c26494b2f672509",
+          "file": "lab7/tables.spec.ts",
+          "line": 16,
+          "column": 1
+        },
+        {
+          "title": "T4: загальна сума 251 долар",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3090,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:48.480Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a07838ef6032188d560c-db6ac24bc7500a968fb1",
+          "file": "lab7/tables.spec.ts",
+          "line": 24,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "lab7\\variant1.spec.ts",
+      "file": "lab7/variant1.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "V1: додавання п’яти елементів",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1539,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:49.711Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6b40ddf9c196fc6eadeb-91e614a35e5a7bb4a3c9",
+          "file": "lab7/variant1.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "V2: видалення двох із п’яти елементів",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 1845,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:49.847Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6b40ddf9c196fc6eadeb-da8ac6ca6f7c8352ba49",
+          "file": "lab7/variant1.spec.ts",
+          "line": 13,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "lab7\\windows-frames.spec.ts",
+      "file": "lab7/windows-frames.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "W1: нова та вихідна вкладки",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1641,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:51.258Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f8975e853448919005b4-603ed91dc708b460d053",
+          "file": "lab7/windows-frames.spec.ts",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "W2: введення тексту у фреймі",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "lab7",
+              "projectName": "lab7",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 5017,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T12:25:51.388Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f8975e853448919005b4-377e72e6f9f6e86e7e00",
+          "file": "lab7/windows-frames.spec.ts",
+          "line": 13,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-11T12:25:35.269Z",
+    "duration": 21203.725,
+    "expected": 26,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

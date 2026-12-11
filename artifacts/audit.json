@@ -1,0 +1,23 @@
+{
+  "username_before_specs": 0,
+  "username_before_all": 1,
+  "username_after": 1,
+  "card_before_literal_css": 0,
+  "card_before_data_test": 3,
+  "card_after": 1,
+  "locators_in_specs": 0,
+  "assertions_in_objects": 0,
+  "source_files": {
+    "baseline\\lab6\\data.js": "ada613172e995e411ff942e71987eb270495f7df67ed4d03de773f6a3258bfc6",
+    "baseline\\lab6\\helpers.js": "feed3a0dac31cd817cc25c1f8bf2ab91486de40ea6c724f0b727963458515d25",
+    "baseline\\lab6\\inventory.spec.js": "48426f09b325a0d684fc4718970d8378ff60459377a2855ac7e396d373cdf24d",
+    "baseline\\lab6\\login.spec.js": "8310716f2b527e7a82ae623fa6d02023f0b6f798d2369da35322658956b7a276",
+    "baseline\\lab7\\dialogs.spec.ts": "eab63d68c0e2cf934ba945f9282f06afbbc5c8699a50fd36642651fa1cc63adc",
+    "baseline\\lab7\\dynamic.spec.ts": "d1d46d08e713ee0a2ed6a913f90aeb1bc4da6fcaaab49c5963603c2a1b42f581",
+    "baseline\\lab7\\files.spec.ts": "3bbf8a70f0af4d375a6463a82eaa05d97477a8f02cb54fd47f7d0ea7c6a34382",
+    "baseline\\lab7\\forms.spec.ts": "cf8fa88bc2a6f3ae7368653b138fb2140f0149761ba0301acfa81c01887c9797",
+    "baseline\\lab7\\tables.spec.ts": "37a721dd64a75755e4cc351e8e715a8b908afa81acf97c7952c31828651a6bbb",
+    "baseline\\lab7\\variant1.spec.ts": "b7c50c0aa8d50c4a2147291dbc4947353f65bd19c4d15d4cde40a7db775c21a9",
+    "baseline\\lab7\\windows-frames.spec.ts": "f8815754da7d0187acad43ead0247ccff9164944a4c765df8c55a0d4fafb38c3"
+  }
+}
